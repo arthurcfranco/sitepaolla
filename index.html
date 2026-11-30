@@ -3,6 +3,16 @@
 <html lang="pt-BR">
 <head>
     <meta charset="utf-8"/>
+    <meta http-equiv="Content-Security-Policy"
+      content="default-src 'self';
+               script-src 'self';
+               style-src 'self' https://fonts.googleapis.com;
+               font-src 'self' https://fonts.gstatic.com;
+               img-src 'self' data:;
+               object-src 'none';
+               base-uri 'self';
+               form-action 'self';">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
     <meta content="width=device-width, initial-scale=1" name="viewport"/>
     <meta content="#f7f2ec" name="theme-color"/>
     <meta content="Paolla Simioli, psicóloga clínica em Campo Grande - MS. Psicoterapia presencial e online com acolhimento e escuta atenta. CRP 14/08831-8."
@@ -188,7 +198,7 @@
                                    rel="noopener noreferrer" target="_blank">Conversar pelo WhatsApp</a></div>
             <div class="contact-info">
                 <div><span>WHATSAPP</span><a href="https://wa.me/5567998229993" rel="noopener noreferrer"
-                                             target="_blank">(67) 99822-9993</a></div>
+                                             target="_blank" rel="noopener noreferrer">(67) 99822-9993</a></div>
                 <div><span>E-MAIL</span><a href="mailto:paollasimioli@gmail.com">paollasimioli@gmail.com</a></div>
                 <div><span>ENDEREÇO</span>
                     <p>Rua da Paz, 129 · Sala 11<br/>Jardim dos Estados · Campo Grande, MS</p></div>
@@ -223,7 +233,7 @@
             </div>
             <div class="avaliacoes-indicadores" id="avaliacoes-indicadores"></div>
             <a class="avaliacoes-link" href="https://www.google.com/search?q=paolla+simioli" rel="noopener noreferrer"
-               target="_blank">
+               target="_blank" rel="noopener noreferrer">
                 Ver avaliações no Google
             </a>
         </div>

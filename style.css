@@ -251,7 +251,7 @@ h3 {
 .inicio-aviso {
     font-size: 12px;
     color: #665b55;
-    margin-top: 55px;
+    margin-top: 25px;
 }
 
 .ponto {
@@ -316,7 +316,7 @@ h3 {
 }
 
 .inicio-titulos p + p {
-    margin-top: 0 !important;
+    margin-top: 12px !important;
     margin-bottom: 8px !important;
     text-align: justify;
 }
@@ -459,6 +459,7 @@ h3 {
 }
 
 .queixas-introducao h3 {
+    margin-top: 0;
     margin-bottom: 12px;
 }
 
@@ -947,6 +948,37 @@ details p {
 
 /* ===== INÍCIO: composição da foto no desktop ===== */
 @media (min-width: 721px) {
+    .secao:not(.inicio), .avaliacoes {
+        padding: 40px 0;
+    }
+
+    .inicio {
+        min-height: auto;
+        padding-bottom: 20px;
+    }
+
+    section:not(.inicio) h2 {
+        margin: 0 0 8px;
+        padding-top: 0;
+    }
+
+    section:not(.inicio) h2 + h3 {
+        margin: 0 0 16px;
+    }
+
+    .titulo-secao {
+        margin-bottom: 24px;
+    }
+
+    #queixas .lista-queixas {
+        margin-top: 20px;
+        margin-bottom: 20px;
+    }
+
+    .avaliacoes-resumo {
+        margin: 20px 0 28px;
+    }
+
     .inicio-titulos::before {
         display: none;
     }
@@ -978,15 +1010,17 @@ details p {
         margin: -25px auto 0;
         text-align: center;
     }
+
+    .atendimentos .titulo-secao h2 {
+        margin-bottom: 0;
+    }
+
+    #queixas h2 {
+        margin-bottom: 0;
+    }
+
 }
 
-.atendimentos .titulo-secao h2 {
-    margin-bottom: 0;
-}
-
-.atendimentos .titulo-secao h3 {
-    margin-top: 0;
-}
 
 /* ===== RESPONSIVIDADE: (min-width: 951px) ===== */
 @media (min-width: 951px) {
@@ -1002,13 +1036,7 @@ details p {
     transform: none;
 }
 
-.inicio-titulos p + p {
-    margin-top: 12px !important;
-}
 
-.inicio-aviso {
-    margin-top: 25px;
-}
 
 .inicio h1 {
     line-height: 1.2;

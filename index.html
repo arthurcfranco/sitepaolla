@@ -1,6 +1,7 @@
 <!DOCTYPE html>
 
 <html lang="pt-BR">
+<!-- 01. CONFIGURAÇÕES DO SITE -->
 <head>
     <meta charset="utf-8"/>
     <meta http-equiv="Content-Security-Policy"
@@ -30,55 +31,58 @@
     <link rel="icon" type="image/png" href="fotos/favicon.png">
 </head>
 <body>
-<a class="skip" href="#conteudo">Pular para o conteúdo</a>
-<header class="header">
-    <div class="container nav">
-        <a aria-label="Voltar ao início" class="brand" href="#inicio">
+<a class="pular-conteudo" href="#conteudo">Pular para o conteúdo</a>
+<!-- 02. CABEÇALHO E MENU -->
+<header class="cabecalho">
+    <div class="conteiner navegacao">
+        <a aria-label="Voltar ao início" class="marca" href="#inicio">
     <img src="fotos/logo paolla.png"
          alt="Paolla Simioli - Psicóloga Clínica"
-         class="brand-logo">
+         class="marca-logo">
         </a>
-        <button aria-controls="menu" aria-expanded="false" aria-label="Abrir menu" class="menu-toggle" type="button">☰
+        <button aria-controls="menu" aria-expanded="false" aria-label="Abrir menu" class="menu-botao" type="button">☰
         </button>
         <nav aria-label="Navegação principal" class="menu" id="menu"><a href="#psicoterapia">Psicoterapia</a><a
                 href="#gestalt">Gestalt-terapia</a><a href="#sobre">Sobre mim</a><a
-                href="#atendimentos">Atendimentos</a><a href="#duvidas">Dúvidas</a><a class="nav-cta" href="#contato">Contato</a>
+                href="#atendimentos">Atendimentos</a><a href="#duvidas">Dúvidas</a><a class="menu-contato" href="#contato">Contato</a>
         </nav>
     </div>
 </header>
 <main id="conteudo">
-    <section class="hero section" id="inicio">
-        <div class="container hero-grid">
-            <div class="hero-titulos">
+    <!-- 03. INÍCIO -->
+    <section class="inicio secao" id="inicio">
+        <div class="conteiner inicio-grade">
+            <div class="inicio-titulos">
                 <h1>Psicoterapia presencial e online em Campo Grande - MS</h1>
-                <h2 class="hero-subtitulo"> Um espaço para olhar para si e compreender suas experiências. </h2>
+                <h2 class="inicio-subtitulo"> Um espaço para olhar para si e compreender suas experiências. </h2>
 
-                <p class="hero-paragraph">A psicoterapia pode ser um caminho para compreender o que você está vivendo,
+                <p class="inicio-paragrafo">A psicoterapia pode ser um caminho para compreender o que você está vivendo,
                     reconhecer suas necessidades e ampliar a maneira como se relaciona consigo, com as outras pessoas e
                     com o mundo.</p>
-                <p class="hero-paragraph">Sou Paolla Simioli, psicóloga clínica e Gestalt-terapeuta. Realizo
+                <p class="inicio-paragrafo">Sou Paolla Simioli, psicóloga clínica e Gestalt-terapeuta. Realizo
                     atendimentos psicológicos para adultos, presencialmente em Campo Grande (MS) e online para
                     brasileiros no Brasil e no exterior.</p>
-                <div class="actions">
-                    <a class="btn btn-primary"
+                <div class="acoes">
+                    <a class="botao botao-principal"
                        href="https://wa.me/5567998229993?text=Ol%C3%A1%2C%20Paolla%21%20Gostaria%20de%20saber%20mais%20sobre%20os%20atendimentos."
                        rel="noopener noreferrer" target="_blank">
                         Agendar uma conversa
                     </a>
-                    <a class="btn btn-secondary" href="#psicoterapia">
+                    <a class="botao botao-secundario" href="#psicoterapia">
                         Conheça meu trabalho
                     </a></div>
-                <div class="hero-note"><span class="dot"></span> Atendimento a partir de agendamento prévio</div>
+                <div class="inicio-aviso"><span class="ponto"></span> Atendimento a partir de agendamento prévio</div>
             </div>
-            <div class="hero-visual">
-                <div class="photo-frame"><img alt="Retrato da psicóloga Paolla Simioli" fetchpriority="high"
+            <div class="inicio-visual">
+                <div class="moldura-foto"><img alt="Retrato da psicóloga Paolla Simioli" fetchpriority="high"
                                               src="fotos/imagem paolla 2.avif"/></div>
-                <div class="photo-label">Cada história merece ser acolhida.</div>
+                <div class="legenda-foto">Cada história merece ser acolhida.</div>
             </div>
         </div>
     </section>
-    <section class="section psychotherapy" id="psicoterapia">
-        <div class="container">
+    <!-- 04. SOBRE A PSICOTERAPIA -->
+    <section class="secao psicoterapia" id="psicoterapia">
+        <div class="conteiner">
             <h2>SOBRE A PSICOTERAPIA</h2>
             <h3>Nem sempre é fácil compreender o que sentimos ou encontrar maneiras diferentes de lidar com aquilo
                 que vivemos.</h3>
@@ -90,15 +94,16 @@
             <p>É um processo construído no encontro entre terapeuta e paciente, respeitando a singularidade de cada
                 pessoa, seu tempo, suas necessidades e as possibilidades que surgem ao longo dessa caminhada.</p>
         <img
-                class="psychotherapy-decoracao"
+                class="psicoterapia-decoracao"
                 src="fotos/imagem-presencial.webp"
                 alt=""
                 aria-hidden="true"
                 loading="lazy"
         ></div>
     </section>
-    <section class="section gestalt" id="gestalt">
-        <div class="container gestalt-inner">
+    <!-- 05. GESTALT-TERAPIA -->
+    <section class="secao gestalt" id="gestalt">
+        <div class="conteiner gestalt-conteudo">
             <h2 class="gestalt-titulo">MINHA ABORDAGEM</h2>
             <h3>A psicoterapia a partir da Gestalt-terapia</h3>
             <img alt="" class="gestalt-decoracao" loading="lazy" src="fotos/gestalt-terapia.png"/>
@@ -112,32 +117,34 @@
             <p>Mais do que oferecer respostas prontas, a proposta é construir um espaço em que novas compreensões e
                 possibilidades possam surgir a partir da própria experiência.</p></div>
     </section>
-    <section class="section concerns" id="queixas">
-        <div class="container">
-            <div class="concerns-intro">
+    <!-- 06. QUANDO PROCURAR PSICOTERAPIA -->
+    <section class="secao queixas" id="queixas">
+        <div class="conteiner">
+            <div class="queixas-introducao">
                 <h2>QUANDO PROCURAR PSICOTERAPIA?</h2>
                 <h3>Existem diferentes motivos para iniciar um processo terapêutico.</h3>
                 <p>Nem sempre procuramos terapia porque sabemos exatamente o que está acontecendo. Às vezes, existe
                     apenas a percepção de que algo não está bem ou de que determinadas situações têm sido difíceis de
                     lidar.</p>
                 <p>O acompanhamento psicológico pode contribuir em diferentes experiências, como:</p></div>
-            <div class="chips"><span>Ansiedade, angústia e sofrimento emocional.</span><span>Dificuldades nos relacionamentos amorosos e familiares.</span><span>Sobrecarga emocional e esgotamento profissional.</span><span>Momentos de mudanças e transições de vida.</span><span>Luto e experiências de perda.</span><span>Dificuldades relacionadas à autoestima e à autoconfiança.</span><span>Conflitos internos e dificuldade de reconhecer as próprias necessidades.</span><span>Busca por autoconhecimento e compreensão de si.</span>
+            <div class="lista-queixas"><span>Ansiedade, angústia e sofrimento emocional.</span><span>Dificuldades nos relacionamentos amorosos e familiares.</span><span>Sobrecarga emocional e esgotamento profissional.</span><span>Momentos de mudanças e transições de vida.</span><span>Luto e experiências de perda.</span><span>Dificuldades relacionadas à autoestima e à autoconfiança.</span><span>Conflitos internos e dificuldade de reconhecer as próprias necessidades.</span><span>Busca por autoconhecimento e compreensão de si.</span>
             </div>
-            <img class="concerns-decoracao"
+            <img class="queixas-decoracao"
                 src="fotos/espirais paolla 2.png"
                 alt=""
                 loading="lazy">
-            <div class="concerns-intro">
-            <p class="concerns-end"><em>Cada processo terapêutico é singular e parte daquilo que a pessoa apresenta e
+            <div class="queixas-introducao">
+            <p class="queixas-final"><em>Cada processo terapêutico é singular e parte daquilo que a pessoa apresenta e
                 vivencia</em>.</p></div>
         </div>
     </section>
-    <section class="section" id="sobre">
-        <div class="container split">
-            <div class="secondary-photo">
+    <!-- 07. SOBRE MIM -->
+    <section class="secao" id="sobre">
+        <div class="conteiner grade-sobre">
+            <div class="foto-sobre">
                 <img alt="Paolla Simioli, psicóloga clínica" loading="lazy" src="fotos/imagem paolla.avif"/>
             </div>
-            <div class="about-text">
+            <div class="sobre-texto">
                 <h2>SOBRE MIM</h2>
                 <h3>Prazer, sou Paolla.</h3>
                 <p>Sou psicóloga clínica, formada pela Universidade Católica Dom Bosco (UCDB), e Gestalt-terapeuta com
@@ -150,29 +157,30 @@
                     história, suas relações e as diferentes formas de estar no mundo.</p></div>
         </div>
     </section>
-    <section class="section services" id="atendimentos">
-        <div class="container">
-            <div class="section-heading">
+    <!-- 08. MODALIDADES DE ATENDIMENTO -->
+    <section class="secao atendimentos" id="atendimentos">
+        <div class="conteiner">
+            <div class="titulo-secao">
                 <h2>MODALIDADES DE ATENDIMENTO</h2>
                 <h3>Psicoterapia presencial e online</h3></div>
-            <div class="cards">
+            <div class="cartoes">
                 <!-- Atendimento presencial -->
-                <div class="service-item">
-                    <article class="service-card">
-                        <span class="card-number">01 /</span>
-                        <div class="service-icon">⌂</div>
+                <div class="atendimento-item">
+                    <article class="atendimento-cartao">
+                        <span class="cartao-numero">01 /</span>
+                        <div class="atendimento-icone">⌂</div>
                         <h3>Atendimento presencial</h3>
                         <p>Os atendimentos presenciais são realizados em Campo Grande, Mato Grosso do Sul, em um espaço reservado para o acompanhamento psicológico.</p>
                         <a href="#contato">Saiba como agendar</a>
                     </article>
-                    <img alt="Ilustração do consultório de psicoterapia presencial" class="service-image" loading="lazy"
+                    <img alt="Ilustração do consultório de psicoterapia presencial" class="atendimento-imagem" loading="lazy"
                          src="fotos/imagem-presencial.webp"/>
                 </div>
                 <!-- Atendimento online -->
-                <div class="service-item">
-                    <article class="service-card">
-                        <span class="card-number">02 /</span>
-                        <div class="service-icon">◌</div>
+                <div class="atendimento-item">
+                    <article class="atendimento-cartao">
+                        <span class="cartao-numero">02 /</span>
+                        <div class="atendimento-icone">◌</div>
                         <h3>Atendimento online</h3>
                         <p>As sessões acontecem por videochamada, permitindo que você realize seu acompanhamento
                             psicológico mesmo estando em outra cidade ou país. Essa modalidade também possibilita que
@@ -180,26 +188,27 @@
                             espaço de escuta e cuidado em meio às experiências de viver longe de casa.</p>
                         <a href="#contato">Saiba como agendar</a>
                     </article>
-                    <img alt="Ilustração de atendimento psicológico por videochamada" class="service-image"
+                    <img alt="Ilustração de atendimento psicológico por videochamada" class="atendimento-imagem"
                          loading="lazy" src="fotos/imagem-online.webp"/>
                 </div>
             </div>
         </div>
     </section>
-    <section class="section contact" id="contato">
-        <div class="container contact-grid">
+    <!-- 09. CONTATO -->
+    <section class="secao contato" id="contato">
+        <div class="conteiner contato-grade">
             <div>
                 <h2>O ENCONTRO COMEÇA AQUI</h2>
                 <h3>Talvez este seja um momento de olhar com mais atenção para aquilo que você está vivendo.</h3>
                 <p>Iniciar a psicoterapia pode despertar dúvidas e inseguranças. O primeiro contato é uma oportunidade
                     para conhecer um pouco mais sobre o trabalho, esclarecer questões sobre o atendimento e compreender
                     como podemos iniciar esse processo. Se você deseja saber mais sobre a psicoterapia, entre em
-                    contato.</p><a class="btn btn-primary"
+                    contato.</p><a class="botao botao-principal"
                                    href="https://wa.me/5567998229993?text=Ol%C3%A1%2C%20Paolla%21%20Gostaria%20de%20agendar%20uma%20consulta."
                                    rel="noopener noreferrer" target="_blank">Conversar pelo WhatsApp</a></div>
-            <div class="contact-info">
+            <div class="contato-informacoes">
                 <div><span>WHATSAPP</span><a href="https://wa.me/5567998229993" rel="noopener noreferrer"
-                                             target="_blank" rel="noopener noreferrer">(67) 99822-9993</a></div>
+                                             target="_blank">(67) 99822-9993</a></div>
                 <div><span>E-MAIL</span><a href="mailto:paollasimioli@gmail.com">paollasimioli@gmail.com</a></div>
                 <div><span>ENDEREÇO</span>
                     <p>Rua da Paz, 129 · Sala 11<br/>Jardim dos Estados · Campo Grande, MS</p></div>
@@ -208,9 +217,10 @@
             </div>
         </div>
     </section>
+    <!-- 10. AVALIAÇÕES GOOGLE -->
     <section class="avaliacoes" id="avaliacoes">
-        <div class="container">
-            <div class="avaliacoes-header">
+        <div class="conteiner">
+            <div class="avaliacoes-cabecalho">
                 <h2>AVALIAÇÕES NO GOOGLE</h2>
                 <h3>O que dizem sobre meu trabalho</h3>
             </div>
@@ -234,17 +244,18 @@
             </div>
             <div class="avaliacoes-indicadores" id="avaliacoes-indicadores"></div>
             <a class="avaliacoes-link" href="https://www.google.com/search?q=paolla+simioli" rel="noopener noreferrer"
-               target="_blank" rel="noopener noreferrer">
+               target="_blank">
                 Ver avaliações no Google
             </a>
         </div>
     </section>
-    <section class="section faq" id="duvidas">
-        <div class="container faq-grid">
+    <!-- 11. PERGUNTAS FREQUENTES -->
+    <section class="secao duvidas" id="duvidas">
+        <div class="conteiner duvidas-grade">
             <div>
                 <h2>PERGUNTAS FREQUENTES</h2>
                 <p>Informações sobre o processo terapêutico e os atendimentos.</p></div>
-            <div class="faq-list">
+            <div class="duvidas-lista">
                 <details>
                     <summary>Como funciona a primeira sessão?</summary>
                     <p>O primeiro encontro é um momento para nos conhecermos, conversar sobre o que motivou a busca pela
@@ -273,11 +284,12 @@
         </div>
     </section>
 </main>
-<footer class="footer">
-    <div class="container footer-inner">
+<!-- 12. RODAPÉ -->
+<footer class="rodape">
+    <div class="conteiner rodape-conteudo">
         <div><strong>Paolla Simioli</strong><span>Psicóloga clínica · CRP 14/08831-8</span></div>
-        <p>© <span id="year">2026</span> Paolla Simioli. Todos os direitos reservados.</p>
-        <p class="emergency">Este site não oferece atendimento de emergência. Em situações de crise, ligue 188 (CVV) ou
+        <p>© <span id="ano">2026</span> Paolla Simioli. Todos os direitos reservados.</p>
+        <p class="emergencia">Este site não oferece atendimento de emergência. Em situações de crise, ligue 188 (CVV) ou
             procure atendimento de urgência.</p></div>
 </footer>
 </body>

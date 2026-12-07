@@ -1,27 +1,28 @@
+/* 01. MENU MOBILE */
 document.addEventListener("DOMContentLoaded", () => {
-    const menuButton = document.querySelector(".menu-toggle");
+    const botaoMenu = document.querySelector(".menu-botao");
     const menu = document.querySelector(".menu");
 
-    if (menuButton && menu) {
-        menuButton.addEventListener("click", () => {
-            const isOpen = menu.classList.toggle("open");
+    if (botaoMenu && menu) {
+        botaoMenu.addEventListener("click", () => {
+            const menuAberto = menu.classList.toggle("aberto");
 
-            menuButton.setAttribute(
+            botaoMenu.setAttribute(
                 "aria-expanded",
-                String(isOpen)
+                String(menuAberto)
             );
         });
 
-        menu.querySelectorAll("a").forEach(link => {
-            link.addEventListener("click", () => {
-                menu.classList.remove("open");
-                menuButton.setAttribute("aria-expanded", "false");
+        menu.querySelectorAll("a").forEach(linkMenu => {
+            linkMenu.addEventListener("click", () => {
+                menu.classList.remove("aberto");
+                botaoMenu.setAttribute("aria-expanded", "false");
             });
         });
     }
 });
 
-/* ===== CARROSSEL DE AVALIAÇÕES ===== */
+/* 02. CARROSSEL DE AVALIAÇÕES */
 
 const avaliacoes = [
     {
@@ -58,18 +59,18 @@ const avaliacoes = [
 
 const trilha = document.querySelector("#avaliacoes-trilha");
 const indicadores = document.querySelector("#avaliacoes-indicadores");
-const btnAnterior = document.querySelector(".avaliacao-seta.anterior");
-const btnProxima = document.querySelector(".avaliacao-seta.proxima");
+const botaoAnterior = document.querySelector(".avaliacao-seta.anterior");
+const botaoProxima = document.querySelector(".avaliacao-seta.proxima");
 
-if (trilha && indicadores && btnAnterior && btnProxima) {
+if (trilha && indicadores && botaoAnterior && botaoProxima) {
 
     let indiceAtual = 0;
 
-    // Criar os cards
+    // Criar os cartões
     avaliacoes.forEach(avaliacao => {
 
-        const card = document.createElement("article");
-        card.className = "avaliacao-card";
+        const cartao = document.createElement("article");
+        cartao.className = "avaliacao-cartao";
 
         const estrelas = document.createElement("span");
         estrelas.className = "estrelas";
@@ -91,8 +92,8 @@ if (trilha && indicadores && btnAnterior && btnProxima) {
         data.className = "avaliacao-data";
         data.textContent = avaliacao.data;
 
-        card.append(estrelas, texto, autor, data);
-        trilha.appendChild(card);
+        cartao.append(estrelas, texto, autor, data);
+        trilha.appendChild(cartao);
     });
 
     function quantidadeVisivel() {
@@ -105,25 +106,25 @@ if (trilha && indicadores && btnAnterior && btnProxima) {
 
     function atualizarCarrossel() {
 
-        const cards = trilha.querySelectorAll(".avaliacao-card");
+        const cartoes = trilha.querySelectorAll(".avaliacao-cartao");
 
-        if (!cards.length) return;
+        if (!cartoes.length) return;
 
         indiceAtual = Math.min(
             indiceAtual,
             totalPaginas() - 1
         );
 
-        const primeiroCard = cards[0];
-        const gap = parseFloat(getComputedStyle(trilha).gap) || 0;
+        const primeiroCartao = cartoes[0];
+        const espacamento = parseFloat(getComputedStyle(trilha).gap) || 0;
 
         const deslocamento =
-            indiceAtual * (primeiroCard.getBoundingClientRect().width + gap);
+            indiceAtual * (primeiroCartao.getBoundingClientRect().width + espacamento);
 
         trilha.style.transform = `translateX(-${deslocamento}px)`;
 
-        btnAnterior.disabled = indiceAtual === 0;
-        btnProxima.disabled = indiceAtual >= totalPaginas() - 1;
+        botaoAnterior.disabled = indiceAtual === 0;
+        botaoProxima.disabled = indiceAtual >= totalPaginas() - 1;
 
         indicadores.replaceChildren();
 
@@ -147,12 +148,12 @@ if (trilha && indicadores && btnAnterior && btnProxima) {
         }
     }
 
-    btnAnterior.addEventListener("click", () => {
+    botaoAnterior.addEventListener("click", () => {
         indiceAtual--;
         atualizarCarrossel();
     });
 
-    btnProxima.addEventListener("click", () => {
+    botaoProxima.addEventListener("click", () => {
         indiceAtual++;
         atualizarCarrossel();
     });

@@ -72,23 +72,23 @@ button {
 }
 
 section:not(.inicio) h2 {
+    font-size: 40px;
     line-height: 1.15;
     letter-spacing: -0.03em;
 }
 
 h2 {
-    font-family: "Cormorant Garamond", serif;
+    font-family: 'Playfair Display', serif;
     font-weight: 600;
-    font-size: clamp(37px, 4vw, 56px);
-    margin: 0 0 25px;
-    color: var(--ferrugem)
+    color: var(--ferrugem);
+    padding-top: 10px;
 }
 
 h3 {
     font-family: "Cormorant Garamond", serif;
-    font-size: 30px;
+    font-size: 28px;
     font-style: italic;
-    font-weight: 700;
+    font-weight: 400;
     color: var(--ferrugem);
 }
 
@@ -196,13 +196,8 @@ h3 {
 }
 
 .inicio h1 {
-    font-family: "Cormorant Garamond", serif;
-    font-size: clamp(28px, 2.7vw, 38px);
-    font-weight: 700;
-    text-transform: uppercase;
-    line-height: 1.2;
-    letter-spacing: -0.03em;
-    margin-top: 0;
+    font-family: 'Playfair Display', serif;
+    font-weight: 600;
 }
 
 .inicio h2 {
@@ -216,8 +211,10 @@ h3 {
 }
 
 .inicio h2.inicio-subtitulo {
-    color: var(--ferrugem);
-    font-weight: 700;
+    transform: translateY(-15px);
+    text-align: left;
+    line-height: 1.3;
+    margin-top: -15px;
 }
 
 .acoes {
@@ -276,7 +273,6 @@ h3 {
     border-radius: 230px 230px 12px 12px;
     overflow: hidden;
     aspect-ratio: 4/5;
-    background: var(--areia);
 }
 
 .moldura-foto img, .foto-sobre img {
@@ -290,7 +286,7 @@ h3 {
     position: absolute;
     right: -25px;
     bottom: 0;
-    background: white;
+    background: rgb(255 255 255 / 0.21);
     padding: 18px 25px;
     font: italic 19px "Playfair Display", serif;
     box-shadow: 0 12px 35px #543c2b18;
@@ -336,10 +332,6 @@ h3 {
 .psicoterapia .conteiner {
     position: relative;
     max-width: 1150px;
-}
-
-.psicoterapia h2 {
-    font-size: 40px;
 }
 
 .psicoterapia h3 {
@@ -408,23 +400,11 @@ h3 {
     pointer-events: none;
 }
 
-.gestalt-titulo {
-    font-size: 42px;
-}
-
-.gestalt h3 {
-    font-size: 30px;
-}
-
 .gestalt h2 em {
     color: var(--ferrugem);
 }
 
 /* ============ 06. QUANDO PROCURAR PSICOTERAPIA ============ */
-
-#queixas h2 {
-    font-size: 35px;
-}
 
 #queixas p,
 #sobre p {
@@ -523,10 +503,6 @@ h3 {
 
 /* ============ 07. SOBRE MIM ============ */
 
-#sobre h2 {
-    font-size: 40px;
-}
-
 .grade-sobre {
     display: grid;
     grid-template-columns: 1fr 1fr;
@@ -575,7 +551,6 @@ h3 {
 /* ============ 08. MODALIDADES DE ATENDIMENTO ============ */
 
 #atendimentos h2 {
-    font-size: 40px;
     text-align: center;
     hyphens: none;
 }
@@ -594,6 +569,10 @@ h3 {
 
 .atendimentos .titulo-secao h2 {
     margin-bottom: 5px;
+}
+
+.atendimentos .titulo-secao h3 {
+    margin-top: 0;
 }
 
 .atendimentos .cartoes {
@@ -623,7 +602,7 @@ h3 {
 }
 
 .atendimento-cartao h3 {
-    font: 400 30px/1.25 "Playfair Display", serif;
+    line-height: 1.25;
     margin: 0 0 14px;
 }
 
@@ -664,14 +643,6 @@ h3 {
 }
 
 /* ============ 09. CONTATO ============ */
-
-#contato h2 {
-    font-size: 35px;
-}
-
-#contato h3 {
-    font-size: 25px;
-}
 
 #contato p {
     text-align: justify;
@@ -722,10 +693,6 @@ h3 {
 
 /* ============ 10. AVALIAÇÕES GOOGLE ============ */
 
-#avaliacoes h3 {
-    font-size: 25px;
-}
-
 .avaliacoes {
     padding: 50px 0 70px;
     background: #f7f1eb;
@@ -733,9 +700,6 @@ h3 {
 }
 
 .avaliacoes-cabecalho h2 {
-    font-family: "Cormorant Garamond", serif;
-    font-size: 35px;
-    font-weight: 600;
     margin: 12px 0;
 }
 
@@ -896,14 +860,6 @@ h3 {
 
 /* ============ 11. PERGUNTAS FREQUENTES ============ */
 
-#duvidas h2 {
-    font-size: 40px;
-}
-
-#duvidas h3 {
-    font-size: 20px;
-}
-
 .duvidas-grade {
     display: grid;
     grid-template-columns: .85fr 1.15fr;
@@ -982,7 +938,55 @@ details p {
     margin: 0;
 }
 
+.credito-desenvolvimento a {
+    color: inherit;
+    text-decoration: underline;
+}
+
 /* ============ 13. COMPONENTES COMPARTILHADOS ============ */
+
+/* ===== INÍCIO: composição da foto no desktop ===== */
+@media (min-width: 721px) {
+    .inicio-titulos::before {
+        display: none;
+    }
+
+    .inicio-visual {
+        isolation: isolate;
+        width: 100%;
+        padding: 16px 0 30px;
+    }
+
+    .inicio-visual::before {
+        content: "";
+        position: absolute;
+        width: 100%;
+        aspect-ratio: 1;
+        top: -10px;
+        left: 50%;
+        transform: translateX(-50%);
+        background: url("fotos/espirais paolla.png") center / contain no-repeat;
+        opacity: 0.50;
+        z-index: -1;
+        pointer-events: none;
+    }
+
+    .legenda-foto {
+        position: relative;
+        right: auto;
+        bottom: auto;
+        margin: -25px auto 0;
+        text-align: center;
+    }
+}
+
+.atendimentos .titulo-secao h2 {
+    margin-bottom: 0;
+}
+
+.atendimentos .titulo-secao h3 {
+    margin-top: 0;
+}
 
 /* ===== RESPONSIVIDADE: (min-width: 951px) ===== */
 @media (min-width: 951px) {
@@ -991,6 +995,24 @@ details p {
         justify-self: end;
         transform: translateX(30px);
     }
+}
+
+.inicio h2.inicio-subtitulo {
+    margin-bottom: 20px;
+    transform: none;
+}
+
+.inicio-titulos p + p {
+    margin-top: 12px !important;
+}
+
+.inicio-aviso {
+    margin-top: 25px;
+}
+
+.inicio h1 {
+    line-height: 1.2;
+    margin-bottom: 25px;
 }
 
 /* ===== RESPONSIVIDADE: (max-width: 950px) ===== */
@@ -1036,8 +1058,21 @@ details p {
         margin-bottom: 24px;
     }
 
+    .inicio h2.inicio-subtitulo {
+        padding-top: 10px;
+        padding-bottom: 20px;
+        transform: translateY(-20px);
+    }
+
+    #psicoterapia h3 {
+        font-size: 19px;
+        font-weight: 400;
+        text-align: justify;
+    }
+
+
     section:not(.inicio) h2, #queixas h2, #sobre h2,
-    #duvidas h2, .psicoterapia h2, .gestalt-titulo, .atendimentos .titulo-secao h2 {
+    #duvidas h2, .gestalt-titulo, .atendimentos .titulo-secao h2 {
         font-size: clamp(25px, 7vw, 34px);
         margin: 0 0 12px;
         line-height: 1.15;
@@ -1047,13 +1082,12 @@ details p {
         overflow-wrap: break-word;
     }
 
-    #atendimentos h2 {
-        font-size: 20px;
-        text-align: left;
+    #queixas h3 {
+        padding-bottom: 20px;
     }
 
-    #contato h2 {
-        font-size: 23px;
+    #atendimentos h2 {
+        text-align: left;
     }
 
     #avaliacoes h2,
@@ -1061,9 +1095,10 @@ details p {
         text-align: center;
     }
 
-    section h3, .psicoterapia h3, .gestalt h3, #contato h3, #duvidas h3, .atendimentos .titulo-secao h3 {
-        font-size: 23px;
+    section h3, .gestalt h3, #contato h3, #duvidas h3, .atendimentos .titulo-secao h3 {
+        font-size: 19px;
         line-height: 1.25;
+        font-weight: 400;
         margin: 0 0 16px;
         text-align: left;
         text-wrap: wrap;
@@ -1071,14 +1106,11 @@ details p {
         overflow-wrap: break-word;
     }
 
-    #duvidas h3 {
-        font-size: 20px;
-    }
-
     /* Textos justificados com hifenização na versão mobile. */
     .inicio-paragrafo, .inicio-titulos p + p, .psicoterapia p, .gestalt p, #queixas p, #sobre p, .atendimento-cartao p, #contato p, .contato-informacoes p, .avaliacao-texto, details p, .rodape p, p {
         text-align: justify;
         hyphens: auto;
+        font-size: 14px;
     }
 
     .inicio-grade, .grade-sobre, .duvidas-grade, .contato-grade {
@@ -1147,8 +1179,10 @@ details p {
     /* INÍCIO: título, foto, texto e ações */
     .inicio {
         display: block;
-        padding: 32px 0 40px;
+        padding: 12px 0 40px;
         min-height: 0;
+        position: relative;
+        overflow: hidden;
     }
 
     .inicio-grade {
@@ -1160,23 +1194,28 @@ details p {
         display: contents;
     }
 
+
     .inicio-titulos::before {
-        display: none;
+        display: block;
+        width: 270px;
+        height: 270px;
+        top: 250px;
+        right: -30px;
+        left: 25px;
+        opacity: 0.50;
+        z-index: 0;
     }
 
     .inicio h1 {
-        font-size: 21px;
-        margin: 0;
-        order: 0;
+        font-size: 30px;
+        font-weight: 900;
         line-height: 1.2;
-        overflow-wrap: break-word;
-        text-align: left;
         text-wrap: wrap;
-        hyphens: none;
+        text-align: left;
     }
 
     .inicio h2 {
-        font-size: clamp(23px, 6.5vw, 30px);
+        font-size: clamp(20px, 6.5vw, 25px);
         margin: 0;
         order: 1;
         text-align: left;
@@ -1189,17 +1228,21 @@ details p {
         order: 2;
         width: min(100%, 310px);
         max-width: 100%;
-        margin: 0 auto;
+        margin: -25px auto 0;
         padding: 0;
     }
 
     .moldura-foto {
-        aspect-ratio: 4 / 5;
+        width: 250px;
+        max-width: 100%;
+        margin: 0 auto;
     }
 
+
     .legenda-foto {
+        margin-top: -25px;
         position: static;
-        font-size: 16px;
+        font-size: 20px;
         padding: 10px 12px;
         text-align: center;
     }
@@ -1236,9 +1279,9 @@ details p {
         align-items: stretch;
     }
 
-    .psicoterapia h2, .psicoterapia h3, .psicoterapia p {
-        width: 100%;
-        max-width: 100%;
+    #psicoterapia h2 {
+        font-family: 'Playfair Display', serif;
+        font-weight: 600;
     }
 
     .psicoterapia p {
@@ -1258,9 +1301,6 @@ details p {
         order: -2;
     }
 
-    .psicoterapia p:first-of-type {
-        order: -1;
-    }
 
     /* GESTALT */
     .gestalt-conteudo {
@@ -1285,6 +1325,7 @@ details p {
 
     /* QUEIXAS */
     #queixas .lista-queixas {
+        padding-top: 20px;
         grid-template-columns: minmax(0, 1fr);
         gap: 8px;
         margin: 20px 0;
@@ -1297,11 +1338,16 @@ details p {
     }
 
     .queixas-decoracao {
-        position: static;
-        width: 150px;
+        position: absolute;
+        top: 30px;
+        left: 80%;
+        right: auto;
+        bottom: auto;
+        transform: translateX(-50%);
+        width: 180px;
         height: auto;
-        margin: 20px auto 12px;
-        opacity: .7;
+        opacity: 0.50;
+        z-index: 0;
     }
 
     #queixas .queixas-final {
@@ -1351,10 +1397,6 @@ details p {
     .atendimento-cartao p {
         text-align: justify;
         hyphens: auto;
-    }
-
-    .atendimento-cartao h3 {
-        font-size: 26px;
     }
 
     .atendimento-icone {

@@ -953,6 +953,32 @@ details p {
     text-decoration: underline;
 }
 
+.whatsapp-flutuante {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    width: 60px;
+    height: 60px;
+    background: #25D366;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+    z-index: 999;
+    transition: transform 0.2s ease;
+}
+
+.whatsapp-flutuante img {
+    width: 32px;
+    height: 32px;
+    filter: brightness(0) invert(1);
+}
+
+.whatsapp-flutuante:hover {
+    transform: scale(1.08);
+}
+
 /* ============ 13. COMPONENTES COMPARTILHADOS ============ */
 
 /* ===== INÍCIO: composição da foto no desktop ===== */
@@ -1501,4 +1527,6 @@ details p {
     .avaliacoes-trilha {
         transition: none;
     }
+
+
 }

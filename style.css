@@ -979,6 +979,61 @@ details p {
     transform: scale(1.08);
 }
 
+
+/* Política de Privacidade */
+
+.politica-privacidade {
+    padding: 50px 0;
+    background: var(--creme);
+    min-height: 100vh;
+}
+
+.politica-privacidade .conteiner {
+    max-width: 900px;
+}
+
+.politica-privacidade h1 {
+    font-family: "Playfair Display", serif;
+    font-size: clamp(30px, 4vw, 42px);
+    color: var(--ferrugem);
+    margin: 25px 0;
+}
+
+.politica-privacidade h2 {
+    font-size: 24px;
+    margin: 25px 0 12px;
+}
+
+.politica-privacidade p,
+.politica-privacidade li {
+    font-size: 16px;
+    line-height: 1.8;
+    color: var(--texto-suave);
+}
+
+.politica-privacidade p {
+    margin-bottom: 12px;
+}
+
+.politica-privacidade ul {
+    padding-left: 25px;
+    margin-bottom: 20px;
+}
+
+.politica-privacidade a {
+    color: var(--ferrugem);
+    text-decoration: underline;
+}
+
+.voltar-site {
+    font-size: 14px;
+}
+
+.link-privacidade a {
+    color: inherit;
+    text-decoration: underline;
+}
+
 /* ============ 13. COMPONENTES COMPARTILHADOS ============ */
 
 /* ===== INÍCIO: composição da foto no desktop ===== */
@@ -1468,6 +1523,9 @@ details p {
     .atendimento-imagem {
         order: -1;
         border-radius: 12px 12px 0 0;
+        width: 100%;
+        height: 200px;
+        object-fit: cover;
     }
 
     /* CONTATO, AVALIAÇÕES E RODAPÉ */
